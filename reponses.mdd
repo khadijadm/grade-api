@@ -1,0 +1,4 @@
+#Q1:
+test_coefficients_are_used protege la moyenne ponderee
+test_empty_list_is_rejected protege le rejet d'une liste vide
+test_empty_mark_is_inclusive echouerait avec >(10 ne serait plus valide)
